@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — LearnHub</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand"><a href="index.html">LearnHub</a></h1>
+      <nav class="main-nav">
+        <a href="courses.html">Courses</a>
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Contact</h2>
+    <p>Have suggestions? Want to contribute? Send a message:</p>
+    <form id="contactForm">
+      <label>Name<input type="text" id="name" required></label>
+      <label>Email<input type="email" id="email" required></label>
+      <label>Message<textarea id="message" rows="5" required></textarea></label>
+      <button type="submit">Send</button>
+    </form>
+    <p id="status"></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© LearnHub</p>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>

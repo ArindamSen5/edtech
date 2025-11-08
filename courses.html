@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Courses — LearnHub</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand"><a href="index.html">LearnHub</a></h1>
+      <nav class="main-nav">
+        <a href="courses.html">Courses</a>
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2 id="courses">Courses</h2>
+
+    <section id="python" class="course">
+      <h3>Beginner Python</h3>
+      <p>5 lessons • Project: To-Do App</p>
+      <div class="video-wrap">
+        <!-- Sample YouTube embed -->
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/rfscVS0vtbw" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <p>Lesson notes and code in the repository.</p>
+    </section>
+
+    <section id="webdev" class="course">
+      <h3>Web Development</h3>
+      <p>HTML, CSS, JavaScript — Build responsive pages.</p>
+      <a href="courses.html#webdev">Start learning</a>
+    </section>
+
+    <section id="data" class="course">
+      <h3>Data Analysis</h3>
+      <p>Use Python, Pandas and visualizations to analyze data.</p>
+    </section>
+
+    <section class="quiz">
+      <h3>Quick Quiz (JS)</h3>
+      <p>Test your basic HTML knowledge:</p>
+      <div id="quiz">
+        <p id="qtext">What does HTML stand for?</p>
+        <ol id="choices">
+          <li><button data-correct="false">Home Tool Markup Language</button></li>
+          <li><button data-correct="true">HyperText Markup Language</button></li>
+          <li><button data-correct="false">Hyperlinks Text Mark Language</button></li>
+        </ol>
+        <p id="result"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© LearnHub</p>
+    </div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
